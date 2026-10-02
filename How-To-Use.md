@@ -1,4 +1,5 @@
-## All the fonctionalities of PhasmoBPM can be found and explained here
+# Fonctionalities
+*(All the fonctionalities of PhasmoBPM can be found and explained here)*
 
 ### BPM Calculator
 
