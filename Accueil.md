@@ -1,4 +1,5 @@
-# Bienvenue sur le wiki de PhasmoBPM !
+# Introduction
+**Bienvenue sur le wiki de PhasmoBPM !**
 
 <u>**PhasmoBPM**</u> est un projet ayant vu le jour le ***Vendredi 2 Octobre 2026***. <br>
 
