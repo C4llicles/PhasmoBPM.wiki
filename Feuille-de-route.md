@@ -1,5 +1,5 @@
 # To-Do
-*(Here is the roadmap of our project)*
+*(Vous trouverez ici toutes les fonctionnalitées prévues pour PhasmoBPM)*
 
 - [x] Test
 - [ ] BMP Calculator
