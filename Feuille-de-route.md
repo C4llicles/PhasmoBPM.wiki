@@ -1,8 +1,7 @@
 # To-Do
 *(Vous trouverez ici toutes les fonctionnalitées prévues pour PhasmoBPM)*
 
-- [x] Test
-- [ ] BMP Calculator
-- [ ] Chronometer
-- [ ] Obambo Cylcle
-- [ ] Sanity Calculator
+- [ ] Calculateur de BPM
+- [ ] Chronometre
+- [ ] Calculateur de cycles de l'Obambo
+- [ ] Calculateur de santé mentale
