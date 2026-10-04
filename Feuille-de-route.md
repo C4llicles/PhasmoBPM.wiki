@@ -5,3 +5,4 @@
 - [ ] Chronometre
 - [ ] Calculateur de cycles de l'Obambo
 - [ ] Calculateur de santé mentale
+- [ ] Touche pause ecran floute
